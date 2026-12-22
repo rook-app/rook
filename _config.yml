@@ -1,0 +1,10 @@
+# Rook's public website, built by GitHub Pages (Jekyll) from the Markdown files here.
+title: Rook
+description: An AI accountability coach for iPhone.
+# The repository's name: pages are served from https://<owner>.github.io/<baseurl>/
+baseurl: /rook
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - README.md
