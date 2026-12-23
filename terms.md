@@ -6,7 +6,7 @@ permalink: /terms/
 
 # Terms of Use
 
-Last updated 22 December 2026
+Last updated 23 December 2026
 {: .updated}
 
 ## The service
@@ -25,12 +25,12 @@ It is not a therapist, doctor, lawyer or financial adviser, and it does not give
 
 Rook is not an emergency service. If you are in danger or thinking about harming yourself, call your local emergency number (000 in Australia, 911 in the US). You can also call a crisis line, such as Lifeline on 13 11 14 in Australia, or 988 in the US.
 
-## Subscription and free trial
+## Subscription
 
-Rook needs a subscription, and new subscribers get a 7-day free trial. Apple handles all payments:
+Rook needs a subscription. Apple handles all payments:
 
 - The App Store shows the price before you subscribe.
-- Payment is charged to your Apple ID when the free trial ends. To avoid being charged, cancel at least 24 hours before the trial ends.
+- Payment is charged to your Apple Account when you confirm the purchase.
 - The subscription renews automatically unless you cancel at least 24 hours before the current period ends. Apple charges each renewal within the 24 hours before the period ends.
 - To manage or cancel, open your iPhone's Settings, tap your name, then tap Subscriptions.
 - Refunds are handled by Apple under its own policies, at [reportaproblem.apple.com](https://reportaproblem.apple.com).

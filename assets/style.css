@@ -146,4 +146,16 @@ td:first-child { font-weight: 600; white-space: nowrap; }
 
 .hero .soon { color: var(--text-tertiary); font-size: 15px; }
 
+.support {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 8px 0 24px;
+}
+
+.support h2 { font-size: 22px; margin: 0 0 8px; }
+
+.support p { color: var(--text-secondary); margin: 0 0 12px; }
+
+.support strong { color: var(--text); font-weight: 600; }
+
 .home .site-header { visibility: hidden; }
